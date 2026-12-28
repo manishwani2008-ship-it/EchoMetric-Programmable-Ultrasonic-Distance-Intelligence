@@ -1,0 +1,2 @@
+# EchoMetric-Programmable-Ultrasonic-Distance-Intelligence
+EchoMetric is an Arduino Uno ultrasonic project with three modes: live distance measurement with a bar graph, a fun target game, and a programmable alarm that beeps and blinks at your chosen distance. Built solo using an HC-SR04 sensor, I2C LCD, push buttons and knobs, it strengthened my skills in programming, circuit design and problem solving.
